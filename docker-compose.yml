@@ -1,0 +1,14 @@
+services:
+  injective-peggo-exporter:
+    build: .
+    ports:
+      - "9001:9001"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+    environment:
+      # Override config via env (optional)
+      - CONFIG_PATH=/app/config.yaml
+      - PORT=9001
+      # - INJ_LCD=https://lcd.injective.network
+      # - ETH_RPC_URL=https://mainnet.infura.io/v3/YOUR_KEY
+    restart: unless-stopped

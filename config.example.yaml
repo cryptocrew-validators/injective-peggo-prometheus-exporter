@@ -1,0 +1,15 @@
+# Example configuration - copy to config.yaml and customize
+# Environment variables override file values: INJ_LCD, ETH_RPC_URL, PORT, etc.
+
+inj_lcd: "https://lcd.injective.network"
+
+orchestrators:
+  - orchestrator_name: "cryptocrew"
+    inj_orchestrator_inj_address: "inj1q7my6c4sp3c59kyk6u3du0djcxqg80lh4z00qk"
+
+# Optional: for ETH balance metrics
+eth_rpc_url: ""  # "https://mainnet.infura.io/v3/YOUR_KEY"
+
+request_timeout_s: 15
+port: 9001
+scrape_interval_s: 60
